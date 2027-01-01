@@ -5,3 +5,5 @@
 </p>
 
 <p align="center"><b>Nobody asked. We generated.</b></p>
+
+<p align="center"><a href="https://t.me/addstickers/SlopFactoryInc">Telegram stickers</a></p>

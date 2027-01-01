@@ -1,0 +1,16 @@
+01-greetings.png  👋
+02-approved.png  👍
+03-denied.png  👎
+04-mwahaha.png  😈
+05-fired.png  🔥
+06-ship-it.png  🚀
+07-high-six.png  🖐
+08-generating.png  ⏳
+09-nobody-asked.png  🤷
+10-im-done.png  🫠
+11-love-it.png  😍
+12-redo.png  😡
+13-watching.png  👀
+14-who-made-this.png  😱
+15-a-prompt.png  🥱
+16-thanks.png  🙏

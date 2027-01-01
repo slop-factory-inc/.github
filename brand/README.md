@@ -31,6 +31,12 @@
 
 <img src="mascot/director-slop-wave.png" width="30%" alt="Director Slop waving"> <img src="mascot/director-slop-point.png" width="28%" alt="Director Slop pointing"> <img src="mascot/director-slop-overlord.png" width="32%" alt="Director Slop with both hands raised">
 
+## Stickers
+
+[![Director Slop stickers](stickers/preview.png)](https://t.me/addstickers/SlopFactoryInc)
+
+[Add to Telegram](https://t.me/addstickers/SlopFactoryInc) · [Files and source](stickers)
+
 ## Poster
 
 <img src="posters/resistance-is-sloppy.png" width="50%" alt="Resistance is sloppy">
